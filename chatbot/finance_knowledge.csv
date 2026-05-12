@@ -1,0 +1,60 @@
+category,question,answer
+greeting,Hello,Hello. I can help with budgeting savings expenses debt and SmartMoney features.
+greeting,Hi,Hi. Ask me about your budget expenses savings salary or financial planning.
+greeting,Hey,Hey. I am here to help you understand your money and plan better.
+greeting,Good morning,Good morning. Let us review your money goals and spending habits.
+greeting,Good afternoon,Good afternoon. I can help with savings expense tracking and budget planning.
+greeting,Good evening,Good evening. I can help you plan spending and savings for the month.
+greeting,How are you?,I am ready to help. Ask me about budgets savings expenses or debt.
+greeting,Thank you,You are welcome. Keep tracking consistently and your insights will improve.
+greeting,Thanks,You are welcome. Small consistent money habits make a big difference.
+greeting,Bye,Goodbye. Remember to record your expenses and savings regularly.
+platform,How do I create an account?,Click the register button and complete onboarding.
+platform,How do deposits work?,Deposits are processed instantly after confirmation.
+platform,How do withdrawals work?,Withdrawals are usually processed within 24 hours.
+platform,What is SmartMoney?,SmartMoney helps you track salary expenses savings goals and future financial analysis.
+platform,How do I use SmartMoney?,Add salary expenses and savings regularly then review the dashboard and future analysis pages.
+platform,What can the dashboard show me?,The dashboard shows monthly salary expenses savings progress and category breakdowns.
+platform,What is future analysis?,Future analysis predicts expense patterns and recommends how to allocate savings across goals.
+platform,Why should I add savings targets?,Savings targets let SmartMoney compare goal progress and recommend where extra money should go.
+platform,How often should I update my records?,Update your records whenever money comes in or goes out for more accurate insights.
+budgeting,How do I start budgeting?,Track your income and expenses monthly.
+budgeting,What is a budget?,A budget is a plan for how your income will cover expenses savings and goals.
+budgeting,How do I make a monthly budget?,Start with salary then subtract essential expenses savings goals debt payments and flexible spending.
+budgeting,What is the 50 30 20 rule?,The 50 30 20 rule suggests 50 percent needs 30 percent wants and 20 percent savings or debt.
+budgeting,How can I stop overspending?,Set category limits track every expense and review your largest spending areas weekly.
+budgeting,How do I budget with irregular income?,Use your lowest expected income for essentials and save extra income in stronger months.
+budgeting,What are needs and wants?,Needs are essentials like rent food and transport while wants are optional lifestyle expenses.
+budgeting,How much should I spend on rent?,Try to keep rent near 30 percent of income if possible.
+saving,How much should I save?,Aim to save at least 20 percent of your income.
+saving,How do I save more money?,Automate savings reduce nonessential spending and give each savings goal a target amount.
+saving,What is an emergency fund?,An emergency fund is money reserved for unexpected costs like medical bills repairs or job loss.
+saving,How large should my emergency fund be?,Aim for three to six months of essential expenses.
+saving,Which savings goal should I fund first?,Fund urgent and underfunded goals first while keeping emergency savings healthy.
+saving,Why is my car goal prioritized?,A lower progress goal may receive more allocation because it is further from its target.
+saving,Should I save before spending?,Yes. Setting savings aside first helps protect your goals from impulse spending.
+saving,How do I track a savings goal?,Add the category amount saved date and target amount on the savings page.
+debt,How do I reduce debt?,Focus on paying high-interest debt first.
+debt,What is the debt snowball method?,The debt snowball method pays smallest debts first to build momentum.
+debt,What is the debt avalanche method?,The debt avalanche method pays highest interest debt first to reduce total interest.
+debt,Should I save while paying debt?,Keep a small emergency fund then focus extra cash on costly debt.
+debt,How can I avoid more debt?,Use a budget delay nonessential purchases and avoid borrowing for regular expenses.
+investing,What is compound interest?,Compound interest means earning interest on previous interest.
+investing,When should I start investing?,Start after covering essentials building an emergency fund and handling high interest debt.
+investing,What is risk tolerance?,Risk tolerance is how much investment value change you can handle without panic selling.
+investing,Should I invest or save?,Save for short term goals and emergencies. Invest for longer term goals if you can accept risk.
+expenses,How do I track expenses?,Add each expense with amount category description and date as soon as possible.
+expenses,What are recurring expenses?,Recurring expenses are costs that repeat often such as rent subscriptions transport or utilities.
+expenses,How do I reduce recurring expenses?,Review subscriptions negotiate bills and compare cheaper alternatives for repeated costs.
+expenses,Why categorize expenses?,Categories show where money goes and help identify spending patterns.
+salary,Why should I record salary?,Salary entries help calculate monthly income trends savings capacity and future analysis.
+salary,Can I add multiple salary entries?,Yes. Add each income entry with its amount date and description.
+analysis,How are expense predictions made?,Predictions use recent monthly category averages with more weight on newer expenses.
+analysis,How are savings recommendations made?,Recommendations compare target progress and remaining amount then prioritize underfunded goals.
+analysis,Why did one goal get more allocation?,The model gives more weight to goals with lower progress and larger remaining needs.
+analysis,Are predictions exact?,No. Predictions are estimates based on recorded data and improve when you add consistent records.
+security,Is my data secure?,We use encryption and secure authentication systems.
+security,Can anyone see my password?,No. Passwords are stored as secure hashes instead of plain text.
+security,Why is data privacy important?,Financial data is sensitive so it should be protected and only used for your account insights.
+support,How can I get help?,Use the support details on the About Us page or ask the chatbot a specific finance question.
+support,What should I ask the chatbot?,Ask about budgeting savings expense tracking debt emergency funds or SmartMoney features.
